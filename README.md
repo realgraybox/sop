@@ -41,12 +41,12 @@ build it with [i386-musl-kit](https://github.com/realgraybox/i386-musl-kit):
 make CC=i386-musl-gcc
 ```
 
-Sizes on x86_64 (dynamically linked, gcc 13):
+Sizes on x86_64 (dynamically linked, gcc 13) / i386 musl (static linked):
 
 | Build | Size |
 | ----- | ---- |
-| `make` | 142 KB |
-| `make BANK_FIT=-DMM_FIT_NONE` | 84 KB |
+| `make` | 142 KB / 175 KB |
+| `make BANK_FIT=-DMM_FIT_NONE` | 84 KB / 123 KB |
 
 The second has a simpler built-in bank: the hand-made instruments only. Run
 `make clean` before changing options. More of them can be given in `CFLAGS` in
